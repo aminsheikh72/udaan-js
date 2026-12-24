@@ -21,3 +21,20 @@
 // })
 // // console.log(h);
 
+let btn = document.querySelector("button")
+let container = document.querySelector(".container")
+
+
+let isColorChange = false
+let createBox = (e) => {
+    let box = document.createElement("div")
+    box.classList.add("box")
+    let img = document.createElement("img")
+    img.setAttribute("src","photo-1797167730175-8b8953ec4aa8.avif")
+    box.appendChild(img)    
+    container.appendChild(box)
+    
+
+}
+
+btn.addEventListener("click", createBox)
